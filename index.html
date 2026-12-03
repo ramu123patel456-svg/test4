@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090817"><title>PYAAR.EXE — The Floating Kingdom</title>
+<link rel="stylesheet" href="css/style.css">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+</head>
+<body>
+<div id="loading"><div class="load-symbol">✦</div><p>BUILDING YOUR LITTLE UNIVERSE</p><div class="load-line"><i></i></div></div>
+<div id="ui">
+  <header><a href="#" class="logo">PYAAR<span>.EXE</span></a><div class="top-note">A WORLD MADE WITH COURAGE</div><button id="sound" class="sound">SOUND OFF</button></header>
+  <div class="hero-copy" id="heroCopy"><div class="eyebrow">WELCOME TO THE FLOATING KINGDOM</div><h1>Somewhere<br><em>between stars</em><br>and feelings.</h1><p>A little world, created for Payal.</p><button id="begin">ENTER THE KINGDOM <b>↗</b></button></div>
+  <div class="hud"><span>WORLD 01</span><i></i><span>THE HEARTLAND</span></div>
+  <div class="hint" id="hint">DRAG TO LOOK AROUND · SCROLL TO FLY FORWARD</div>
+  <section class="story" id="story">
+    <div class="story-card"><small>01 / THE LITTLE THINGS</small><h2>It's the little things<br>that stay <em>with me.</em></h2><p>Tuzi smile, tuza nature, ani tuzi caring side — ya saglya goshti khup special vatतात. Kadhikadhi ek simple moment suddha divas changla banavto.</p><p>I didn't plan for someone to become this important. But somehow, you did.</p><button class="continue" data-next="memory">CONTINUE THE JOURNEY ↓</button></div>
+  </section>
+  <section class="story" id="memory"><div class="story-card"><small>02 / A FEW MEMORIES</small><h2>Little pieces of<br><em>our story.</em></h2><div class="photos"><img src="assets/images/pyl-photo-1.jpg" alt="Photo one"><img src="assets/images/pyl-photo-2.jpg" alt="Photo two"><img src="assets/images/memories-1.jpg" alt="Memory one"><img src="assets/images/memories-2.jpg" alt="Memory two"></div><p class="photo-note">Add your own photos in assets/images using the exact filenames shown above.</p><button class="continue" data-next="letter">NEXT CHAPTER ↓</button></div></section>
+  <section class="story" id="letter"><div class="story-card letter"><small>03 / SOMETHING I WANTED TO SAY</small><h2>Dear Payal,</h2><p>Mala mahit nahi he sagla kasa sangaycha, pan tu majhya life madhye aalyapasun kahi goshti khup sundar vatayla laglya.</p><p>Tula mi ajun purnapane mahit nasel, ani te completely okay aahe. Tula jitka time hava titka ghe. Mi tuzya decision cha respect karin. Mala fakt evdhach sangaycha aahe ki tu majhyasathi special ahes.</p><p>Mi tula love sobat respect, honesty, loyalty ani time deu shakto. Trust build karayla vel lagto, ani mi tyachi ghai karnaar nahi.</p><button class="continue" data-next="final">ONE LAST THING ↓</button></div></section>
+  <section class="story" id="final"><div class="story-card final-card"><small>THE HEART PORTAL IS OPEN</small><h2>Payal,<br><em>may I ask you something?</em></h2><p>No pressure. No rush. Just an honest question, from the heart.</p><button id="reveal">OPEN THE HEART PORTAL ✦</button><div id="question"><h3>Would you like to<br><em>give us a chance?</em></h3><p>Take your time. Whatever your answer, I will respect it. Your comfort matters most.</p><button id="yes">I'd like that ♡</button><button id="time" class="quiet">I need time</button><p id="reply"></p></div></div></section>
+</div>
+<div id="crosshair">✧</div>
+<script type="module" src="js/world.js"></script>
+</body></html>
